@@ -20,4 +20,4 @@ git push
 ## Links
 - Live site: [carlosaiaez26.github.io/git-practice](https://carlosaiaez26.github.io/git-practice/)
 
-> Tip: always save before committing!
+> Tip: always save before committing!!
